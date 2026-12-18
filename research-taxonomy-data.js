@@ -54,6 +54,9 @@ window.researchTaxonomyData = {
         ]
     },
     papers: [
+        { id: "post-training-detectability", title: "Post-Training at the Edge of Detectability: A Game-Theoretic Approach to Fine-Tuning", themes: ["large-models", "multi-agent"], subcategories: ["agent-stackelberg"], notes: "" },
+        { id: "inference-auctions", title: "Inference Auctions", themes: ["large-models", "algorithms"], subcategories: ["alg-markets"], notes: "" },
+        { id: "diffusion-policy-optimization", title: "DiPOD: Diffusion Policy Optimization without Drifting Apart", themes: ["large-models"], subcategories: [], notes: "" },
         { id: "regularity-based-coarsening", title: "Computationally Efficient Collaborative Communication Via Regularity-Based Coarsening", themes: ["multi-agent", "algorithms"], subcategories: ["agent-collab", "agent-human-ai"], notes: "" },
         { id: "revisiting-gradient-equilibrium", title: "Blackwell Approachability and Gradient Equilibrium are Equivalent", themes: ["algorithms"], subcategories: ["alg-structured"], notes: "" },
         { id: "distortion-ai-alignment-revisited", title: "Distortion of AI Alignment Revisited: RLHF is a Decent Utilitarian Aligner", themes: ["large-models", "multi-agent"], subcategories: ["agent-feedback"], notes: "" },
@@ -61,7 +64,7 @@ window.researchTaxonomyData = {
         { id: "pluralistic-leaderboards", title: "Pluralistic Leaderboards", themes: ["multi-agent"], subcategories: ["agent-feedback"], notes: "" },
         { id: "three-years-rchatgpt", title: "Three Years of r/ChatGPT: Societal Impact Evaluations from Social Media Data", themes: ["multi-agent", "society"], subcategories: ["agent-human-ai", "soc-platforms"], notes: "" },
         { id: "strategic-feature-selection", title: "Strategic Feature Selection", themes: ["trust"], subcategories: ["trust-strategic"], notes: "" },
-        { id: "diffusion-policy-optimization", title: "Diffusion Policy Optimization without Drifting Apart", themes: ["large-models"], subcategories: [], notes: "" },
+        { id: "abstract-token-curriculum", title: "Learn Your Own Thoughts: Abstract Token Curriculum", themes: ["large-models"], subcategories: [], notes: "" },
         { id: "surjectivity", title: "On Surjectivity of Neural Networks: Can you elicit any behavior from your model?", themes: ["large-models"], subcategories: [], notes: "" },
         { id: "assistance-games", title: "Provably Optimal Learning Algorithms for Assistance Games", themes: ["multi-agent"], subcategories: ["agent-collab", "agent-human-ai"], notes: "" },
         { id: "diffusion-language-models", title: "Diffusion Language Models are Provably Optimal Parallel Samplers", themes: ["large-models"], subcategories: [], notes: "" },
